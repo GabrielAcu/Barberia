@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Barbería Inicio - Classic Variant</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#181112",
+                        "charcoal": "#271c1d",
+                        "gold-accent": "#c5a059"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .wood-texture {
+            background-image: linear-gradient(to right, rgba(39, 28, 29, 0.95), rgba(39, 28, 29, 0.95)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuB_6H3dYIKVVhUT0_nQS8zqqxumUNEkH9y86YxrJTAGetGoE0_OaUOJrHtkJgxFg6fZXCf1TqgPLxi0E4cWd61giEqG1oL_8L9ScLHTNsLcncgo-rM4Ilv-XS5aT5x8EdXTBpcZvlziVr4a0KeINI8ZwZZsOEZ_MW_ts1TexnzcGlhCZTdcSPLhNUkQuP0D9gUE42NlmlRp8J_b8kVwzCkSqUnoyCre7I1EojqlXXsML9nvJCgWUOOapIE9J5SpkgIFRVaiR-1RELI);
+            background-blend-mode: overlay
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-white">
+    <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Header / Navigation -->
+        <header
+            class="sticky top-0 z-50 flex items-center justify-between border-b border-solid border-white/10 bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4">
+            <div class="flex items-center gap-8">
+                <nav class="hidden md:flex items-center gap-6">
+                    <a class="text-white hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest"
+                        href="#">Servicios</a>
+                    <a class="text-white hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest"
+                        href="#">Galeria</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4 text-white group">
+                <div class="flex flex-col items-center">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-[-8px]">content_cut</span>
+                    <h2 class="font-serif text-2xl font-bold leading-tight tracking-tight">BARBERÍA</h2>
+                    <p class="text-[10px] tracking-[0.3em] uppercase text-gold-accent font-bold"> Estilo Tradicional</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-8">
+                <nav class="hidden md:flex items-center gap-6">
+                    <a class="text-white hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest"
+                        href="#">Barberos</a>
+                    <a class="text-white hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest"
+                        href="#">Contacto</a>
+                </nav>
+                <button
+                    class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold uppercase tracking-wider hover:bg-red-700 transition-all shadow-lg shadow-primary/20">
+                    Reservar
+                </button>
+            </div>
+        </header>
+        <main class="flex flex-col items-center w-full">
+            <!-- Hero Carousel Section -->
+            <section class="w-full max-w-[1440px] px-4 md:px-10 py-8">
+                <div class="relative overflow-hidden rounded-xl border border-white/5 bg-charcoal">
+                    <div class="flex overflow-x-auto hide-scrollbar snap-x snap-mandatory">
+                        <!-- Slide 1 -->
+                        <div class="flex-none w-full snap-start relative h-[70vh] md:h-[600px]">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105"
+                                data-alt="Modern high fade haircut with sharp edges"
+                                style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuD0rQ4lTEWgt_Qc-FsQzJFts5fOGPrCHyNsVwSmbdOEWIacEVdZNf1QRdc8RxnKckdF0WHvtuzXaZtBhi1FmHSy8aTIoe_xbYn-bd22cb7ce2gw850r_bobHYuegQaO-i2oT9C4Iv-S_QAiDkv95sPO-0ICd8MkGbcmzGuIrwqlLT04kRv6LvZ3Ps85_ke2Pl3ho6xROzdxpu50nnmSQ78oUvonO5OQ7pIiSB1bRghkugQ7iGvmj4GCfRW7tE-Yma_WVRwrtqy7F9g');">
+                            </div>
+                            <div class="absolute bottom-12 left-12 max-w-lg">
+                                <h3 class="font-serif text-4xl md:text-6xl text-white mb-2 italic">Los Mejores Cortes
+                                </h3>
+                                <p class="text-gold-accent text-lg font-medium tracking-wide">Estilo urbano, moderno,
+                                    profesional y accesible</p>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="flex-none w-full snap-start relative h-[70vh] md:h-[600px]">
+                            <div class="absolute inset-0 bg-cover bg-center"
+                                data-alt="Traditional hot towel shave experience"
+                                style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuD2_QOfrzYB4Yd-S9ZKx-79TYtolP2M68WZyZPUt3HK5zIBXFDDhRmXyPfftw826cmwx2vT6EU5BGUicG0JmCtqWPxoOvvWHYGarCLBCKiMpbJgsATl9RqjPLQY-ZuFOHl5pCkejomqesDqZGLA6kVOoCgNB2rwrXdhp5Kuar2_DzH8xy1XMuzUczRh_afCKmzIkAPHr1UV8yWU0BXJsB_i0lCOQBw87Zqv2EWk3B8bUq3kYg3Z6RSP-No7eCY2ZydahS6g3A6Zk68');">
+                            </div>
+                            <div class="absolute bottom-12 left-12 max-w-lg">
+                                <h3 class="font-serif text-4xl md:text-6xl text-white mb-2 italic">Master Beard Sculpt
+                                </h3>
+                                <p class="text-gold-accent text-lg font-medium tracking-wide">Defined edges and premium
+                                    conditioning treatments.</p>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="flex-none w-full snap-start relative h-[70vh] md:h-[600px]">
+                            <div class="absolute inset-0 bg-cover bg-center"
+                                data-alt="Classic pompadour styling on male model"
+                                style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCH8xn0dAFnGw8xVLcTMVi9M1wrDYaVg9QtRrJn32fH1Un2Q7ieFX8QSZbE-QH_xT1v9vH9L9VuxxgoChzAENHUi886F8G88NQgkSRvD0GyHIDMS6RqrVdWY32SDnxRsyoSEhxfpFA25YcYlAME_GujrEKa-qrpe2bG_cMNkPGUs4-slM2graawc8NExzXbNvNpN038rHmUf5IOnlmVlFAfb2z_bstWXhvxIb_Q2QDO5ZXrXJO4Os0BmpMx4mnvIm33aLh_Mc_9ZGk');">
+                            </div>
+                            <div class="absolute bottom-12 left-12 max-w-lg">
+                                <h3 class="font-serif text-4xl md:text-6xl text-white mb-2 italic">Classic Pompadour
+                                </h3>
+                                <p class="text-gold-accent text-lg font-medium tracking-wide">Timeless elegance with a
+                                    modern twist.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Controls -->
+                    <div class="absolute top-1/2 left-4 -translate-y-1/2">
+                        <button
+                            class="size-10 rounded-full bg-white/10 backdrop-blur hover:bg-white/20 flex items-center justify-center transition-all">
+                            <span class="material-symbols-outlined text-white">chevron_left</span>
+                        </button>
+                    </div>
+                    <div class="absolute top-1/2 right-4 -translate-y-1/2">
+                        <button
+                            class="size-10 rounded-full bg-white/10 backdrop-blur hover:bg-white/20 flex items-center justify-center transition-all">
+                            <span class="material-symbols-outlined text-white">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <!-- Introduction Section -->
+            <section class="max-w-[960px] w-full px-6 py-16 text-center">
+                <span class="text-primary font-bold tracking-[0.4em] uppercase text-xs mb-4 block">Nuestra
+                    Trayectoria</span>
+                <h2 class="font-serif text-3xl md:text-5xl mb-6">Desde 2015 Cambiando el look de la gente</h2>
+                <div class="w-24 h-px bg-gold-accent mx-auto mb-8"></div>
+                <p class="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto">
+                    El Pelo puede ser una de las cosas más atractivas de una persona, ¿subestimarías su cuidado?
+                </p>
+            </section>
+            <!-- Feature / Service Grid -->
+            <section class="max-w-[1200px] w-full px-6 py-12">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="group relative overflow-hidden rounded-xl bg-charcoal p-1">
+                        <div class="relative h-64 overflow-hidden rounded-lg mb-4">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Close up of barber cutting hair with shears"
+                                style="background-image: url('/assets/pictures/corte1.jpg');">
+                            </div>
+                        </div>
+                        <div class="px-4 pb-6">
+                            <h4 class="font-serif text-xl mb-1 italic">Corte de La Casa</h4>
+                            <p class="text-gray-400 text-sm mb-4">El corte tradicional, de toda la vida.</p>
+                            <span class="text-gold-accent font-bold text-lg">12.000$</span>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl bg-charcoal p-1">
+                        <div class="relative h-64 overflow-hidden rounded-lg mb-4">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Barber grooming a man's beard with trimmer"
+                                style="background-image: url('/assets/pictures/corte2.jpg');">
+                            </div>
+                        </div>
+                        <div class="px-4 pb-6">
+                            <h4 class="font-serif text-xl mb-1 italic">Corte y Barba</h4>
+                            <p class="text-gray-400 text-sm mb-4">Corde de pelo y además, reacondicionamiento de barba.
+                            </p>
+                            <span class="text-gold-accent font-bold text-lg">14.000$</span>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-xl bg-charcoal p-1">
+                        <div class="relative h-64 overflow-hidden rounded-lg mb-4">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Straight razor shave with hot towel service"
+                                style="background-image: url('/assets/pictures/corte3.jpg');">
+                            </div>
+                        </div>
+                        <div class="px-4 pb-6">
+                            <h4 class="font-serif text-xl mb-1 italic">Alisado</h4>
+                            <p class="text-gray-400 text-sm mb-4">tratamiento para pelo liso</p>
+                            <span class="text-gold-accent font-bold text-lg">25.000$</span>
+                        </div>
+                    </div>
+                    <!-- <div class="group relative overflow-hidden rounded-xl bg-charcoal p-1">
+                        <div class="relative h-64 overflow-hidden rounded-lg mb-4">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110"
+                                data-alt="Full grooming package including hair and beard"
+                                style="background-image: url('/assets/pictures/corte4.jpg');">
+                            </div>
+                        </div>
+                        <div class="px-4 pb-6">
+                            <h4 class="font-serif text-xl mb-1 italic">Full Service</h4>
+                            <p class="text-gray-400 text-sm mb-4">The ultimate grooming and relax package.</p>
+                            <span class="text-gold-accent font-bold text-lg">$85</span>
+                        </div>
+                    </div> -->
+                </div>
+            </section>
+            <!-- CTA Section -->
+            <section class="w-full bg-charcoal wood-texture py-20 px-6 border-y border-white/5">
+                <div class="max-w-[960px] mx-auto text-center">
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4 italic"> ¿Estás listo para cambiar tu
+                        apariencia?</h2>
+                    <!-- <p class="text-gray-300 text-lg mb-10 max-w-xl mx-auto">Join our club and secure your appointment
+                        with our master barbers today. Excellence awaits.</p> -->
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <button
+                            class="bg-primary text-white px-10 py-4 rounded-lg font-bold uppercase tracking-widest hover:bg-red-700 transition-all shadow-xl shadow-primary/30">
+                            Reservá tu turno
+                        </button>
+                        <button
+                            class="bg-white/10 backdrop-blur text-white px-10 py-4 rounded-lg font-bold uppercase tracking-widest hover:bg-white/20 transition-all border border-white/10">
+                            Ver menú
+                        </button>
+                    </div>
+                </div>
+            </section>
+            <!-- Footer -->
+            <footer class="w-full bg-background-dark py-12 px-6 border-t border-white/5">
+                <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="flex flex-col items-center md:items-start">
+                        <div class="flex flex-col items-center md:items-start mb-6">
+                            <span class="material-symbols-outlined text-primary text-4xl">content_cut</span>
+                            <h2 class="font-serif text-2xl font-bold leading-tight tracking-tight">BARBERÍA</h2>
+                            <p class="text-[10px] tracking-[0.3em] uppercase text-gold-accent font-bold">Clásico</p>
+                        </div>
+                        <p class="text-gray-500 text-sm text-center md:text-left"> Diseños Sofisticados para Personas
+                            sofisticadas.</p>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h4 class="font-bold text-sm uppercase tracking-widest text-primary mb-6">Visitanos</h4>
+                        <p class="text-gray-400 mb-2">Av. Mitre 406</p>
+                        <p class="text-gray-400 mb-6">Quilmes Centro, Quilmes</p>
+                        <div class="flex justify-center md:justify-start gap-4">
+                            <a class="size-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm">public</span>
+                            </a>
+                            <a class="size-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm">alternate_email</span>
+                            </a>
+                            <a class="size-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm"> <img src="assets/svg/instagram.svg"
+                                        alt="Instagram" class="w-6 h-6">
+                                </span>
+                            </a>
+                            <a class="size-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-sm"> <img src="assets/svg/whatsapp.svg"
+                                        alt="Whatsapp" class="w-6 h-6">
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h4 class="font-bold text-sm uppercase tracking-widest text-primary mb-6">Horarios</h4>
+                        <div class="grid grid-cols-2 gap-2 text-sm text-gray-400">
+                            <span>Lunes - Viernes</span>
+                            <span>10am - 7pm</span>
+                            <span>Sábados</span>
+                            <span>11am - 6pm</span>
+                            <span>Domingos</span>
+                            <span>Cerrado</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-white/5 text-center text-gray-600 text-xs uppercase tracking-widest">
+                    © 2024 Barbería Classic. All rights reserved.
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+
+</html>

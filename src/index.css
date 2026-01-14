@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .neon-glow {
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #d41132, 0 0 30px #d41132, 0 0 40px #d41132;
+    }
+    .wood-texture {
+        background-image: linear-gradient(to right, rgba(39, 28, 29, 0.95), rgba(39, 28, 29, 0.95)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuB_6H3dYIKVVhUT0_nQS8zqqxumUNEkH9y86YxrJTAGetGoE0_OaUOJrHtkJgxFg6fZXCf1TqgPLxi0E4cWd61giEqG1oL_8L9ScLHTNsLcncgo-rM4Ilv-XS5aT5x8EdXTBpcZvlziVr4a0KeINI8ZwZZsOEZ_MW_ts1TexnzcGlhCZTdcSPLhNUkQuP0D9gUE42NlmlRp8J_b8kVwzCkSqUnoyCre7I1EojqlXXsML9nvJCgWUOOapIE9J5SpkgIFRVaiR-1RELI);
+        background-blend-mode: overlay;
+    }
+    .brick-bg {
+        background-image: linear-gradient(rgba(18, 10, 11, 0.85), rgba(18, 10, 11, 0.95)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuDkioB4TrRtJnFwkQVQ-wZQ5kYcOQmkl86SDNOGRiBy48Ng4AbB1bVbN0CIfvU8A42NTTRwb_6yfswaaQ7kUzvekvQoEO9LXXVx89IQXXlG5bkFHcOrGo4ObcFsIGOTLkiTxM21Nqd-j2XV7TstmCSdq4PrZTRYwMj2c8-08gKWvG0OZwPMgGlqN8tmEf_yeDGZ-OnJE1FKVqVlSjBBvxP3PcKxbzdhBaMck7xhc-5uk0vW7CdYVD1ezXR2gK15WaoKxGF9cuRFid4);
+        background-attachment: fixed;
+        background-size: cover;
+    }
+}
