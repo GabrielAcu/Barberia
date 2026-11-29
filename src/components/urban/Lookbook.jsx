@@ -16,7 +16,7 @@ export default function Lookbook() {
     }
 
     return (
-        <section className="py-24 bg-background-dark">
+        <section id="estilos" className="py-24 bg-background-dark">
             <div className="max-w-[1400px] mx-auto px-6">
                 <div className="flex items-end justify-between mb-12">
                     <div>
@@ -24,16 +24,16 @@ export default function Lookbook() {
                         <h2 className="text-4xl md:text-6xl font-black uppercase tracking-tighter">The Lookbook</h2>
                     </div>
                     <div className="hidden md:flex gap-2">
-                        <button onClick={() => scroll('left')} className="p-3 border border-white/10 rounded-full hover:bg-primary transition-colors">
+                        <button type="button" aria-label="Anterior" onClick={() => scroll('left')} className="p-3 border border-white/10 rounded-full hover:bg-primary transition-colors">
                             <span className="material-symbols-outlined">arrow_back</span>
                         </button>
-                        <button onClick={() => scroll('right')} className="p-3 border border-white/10 rounded-full hover:bg-primary transition-colors">
+                        <button type="button" aria-label="Siguiente" onClick={() => scroll('right')} className="p-3 border border-white/10 rounded-full hover:bg-primary transition-colors">
                             <span className="material-symbols-outlined">arrow_forward</span>
                         </button>
                     </div>
                 </div>
                 {/* Masonry Horizontal Scroll Container */}
-                <div ref={scrollRef} className="flex overflow-x-auto gap-6 pb-8 scrollbar-hide snap-x">
+                <div ref={scrollRef} className="flex overflow-x-auto gap-6 pb-8 hide-scrollbar snap-x">
                     {/* Card 1 */}
                     <div className="min-w-[320px] md:min-w-[400px] snap-start group relative rounded-xl overflow-hidden aspect-[3/4]">
                         <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -42,7 +42,7 @@ export default function Lookbook() {
                         <div className="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80"></div>
                         <div className="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
                             <h3 className="text-2xl font-black uppercase">Skin Fade</h3>
-                            <p className="text-primary font-bold">Tendencia 2024</p>
+                            <p className="text-primary font-bold">Tendencia Actual</p>
                         </div>
                     </div>
                     {/* Card 2 */}

@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Hero() {
     return (
-        <section className="brick-bg min-h-screen flex flex-col items-center justify-center text-center px-4 pt-20">
+        <section id="inicio" className="brick-bg min-h-screen flex flex-col items-center justify-center text-center px-4 pt-20">
             <div className="relative mb-8">
                 {/* Large Neon Graphic Center */}
                 <div className="flex flex-col items-center">
@@ -12,7 +12,7 @@ export default function Hero() {
                         </svg>
                     </div>
                     <h1 className="text-6xl md:text-9xl font-black uppercase tracking-tighter leading-none neon-glow mb-4">
-                        URBAN<br />VARIANT
+                        URBAN<br />CUTS
                     </h1>
                 </div>
             </div>
@@ -20,12 +20,18 @@ export default function Hero() {
                 Estilo Urbano. Cortes Precisos. Energía Pura.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-                <button className="border-2 border-white text-white px-8 py-4 rounded-lg font-black uppercase tracking-widest hover:bg-white hover:text-background-dark transition-all">
+                <a
+                    href="#estilos"
+                    className="border-2 border-white text-white px-8 py-4 rounded-lg font-black uppercase tracking-widest hover:bg-white hover:text-background-dark transition-all"
+                >
                     Ver Estilos
-                </button>
-                <button className="bg-primary text-white px-8 py-4 rounded-lg font-black uppercase tracking-widest hover:bg-primary/80 transition-all">
+                </a>
+                <a
+                    href="#servicios"
+                    className="bg-primary text-white px-8 py-4 rounded-lg font-black uppercase tracking-widest hover:bg-primary/80 transition-all"
+                >
                     Nuestros Servicios
-                </button>
+                </a>
             </div>
         </section>
     )

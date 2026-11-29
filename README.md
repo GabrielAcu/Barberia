@@ -1,123 +1,47 @@
-# 💈 Barbería - Classic & Urban Cuts
+# 💈 Barbería — Classic & Urban Cuts
 
-Aplicación web moderna de barbería construida con React, Vite, Tailwind CSS y Supabase. Presenta dos variantes de diseño únicos: **Classic** (tradicional y elegante) y **Urban** (moderno con efectos neón).
+Landing page interactiva de barbería construida con **React 19, Vite y Tailwind CSS**, pensada como proyecto de muestra con **dos propuestas visuales completas** en una misma aplicación:
 
-![Barbería Classic](https://github.com/GabrielAcu/Barberia/raw/main/public/assets/pictures/corte1.jpg)
+- **Classic (`/`)**: estética tradicional y elegante, tipografía serif (*Playfair Display*), acentos dorados y carrusel principal.
+- **Urban (`/urban`)**: estética moderna con efecto neón, tipografía bold, galería horizontal (*Lookbook*) y sección de ubicación.
 
-## ✨ Características
+## ✨ Qué incluye
 
-- 🎨 **Dos temas visuales**: Classic y Urban
-- ⚡ **Rendimiento optimizado** con Vite
-- 🎯 **Tailwind CSS v3** para estilos modernos
-- 🗄️ **Integración con Supabase** (opcional)
-- 📱 **Diseño responsive** - funciona en todos los dispositivos
-- 🔄 **React Router** para navegación fluida
-- 💾 **Datos de respaldo** - funciona sin configurar base de datos
+- Cambio directo entre las variantes **Classic** y **Urban** desde la navegación.
+- Diseño **100% responsive** con menú móvil y navegación suave por secciones.
+- **Carrusel interactivo** en Classic y **Lookbook desplazable** en Urban.
+- **Modal de reserva de turnos (demo)** listo para mostrar el flujo sin necesidad de backend.
+- **Integración opcional con Supabase** (`supabase_schema.sql`) con datos de respaldo locales automáticos si no hay variables de entorno configuradas.
+- Listo para desplegar en **Vercel** (`vercel.json` incluido para SPA routing).
 
-## 🚀 Instalación
+## 🛠️ Stack
 
-### Prerrequisitos
+- React 19 + React Router v7
+- Vite 7
+- Tailwind CSS v3
+- Supabase JS *(opcional)*
 
-- Node.js 18+ instalado
-- npm o yarn
+## 🚀 Uso local
 
-### Pasos de instalación
-
-1. Clona el repositorio:
-```bash
-git clone https://github.com/GabrielAcu/Barberia.git
-cd Barberia
-```
-
-2. Instala las dependencias:
 ```bash
 npm install
-```
-
-3. **(Opcional)** Configura Supabase:
-   - Copia el archivo `.env.example` a `.env`
-   - Agrega tus credenciales de Supabase:
-   ```env
-   VITE_SUPABASE_URL=tu_url_de_supabase
-   VITE_SUPABASE_ANON_KEY=tu_clave_anon_de_supabase
-   ```
-   - Ejecuta el script SQL en `supabase_schema.sql` en tu proyecto de Supabase
-
-4. Inicia el servidor de desarrollo:
-```bash
 npm run dev
 ```
 
-5. Abre tu navegador en `http://localhost:5173`
+Abrí `http://localhost:5173` para ver la versión **Classic** y `http://localhost:5173/urban` para la versión **Urban**.
 
-## 🏗️ Estructura del Proyecto
-
-```
-barberia/
-├── src/
-│   ├── components/
-│   │   ├── classic/      # Componentes tema Classic
-│   │   └── urban/        # Componentes tema Urban
-│   ├── pages/
-│   │   ├── HomeClassic.jsx
-│   │   └── HomeUrban.jsx
-│   ├── lib/
-│   │   └── supabase.js   # Cliente de Supabase
-│   └── index.css         # Estilos globales + Tailwind
-├── public/
-│   └── assets/           # Imágenes y assets estáticos
-├── legacy_backup/        # Código HTML original
-└── supabase_schema.sql   # Schema de la base de datos
-```
-
-## 🎯 Rutas
-
-- **`/`** → Versión Classic (Barbería Tradicional)
-- **`/urban`** → Versión Urban (Estilo Moderno/Neón)
-
-## 🛠️ Scripts Disponibles
+### Scripts
 
 ```bash
-npm run dev      # Inicia servidor de desarrollo
-npm run build    # Crea build de producción
-npm run preview  # Previsualiza build de producción
-npm run lint     # Ejecuta ESLint
+npm run dev      # Servidor de desarrollo
+npm run build    # Build de producción
+npm run preview  # Vista previa del build
+npm run lint     # Verificación con ESLint
 ```
 
-## 📦 Tecnologías Utilizadas
+### (Opcional) Conectar Supabase
 
-- **React 19** - Librería UI
-- **Vite 7** - Build tool y dev server
-- **Tailwind CSS v3** - Framework CSS
-- **React Router v7** - Enrutamiento
-- **Supabase** - Backend como servicio (opcional)
-- **Framer Motion** - Animaciones
-- **Lucide React** - Iconos
+La app funciona sin backend usando datos locales. Si en el futuro querés cargar los servicios desde Supabase:
 
-## 🎨 Temas
-
-### Classic
-Diseño tradicional y elegante con:
-- Paleta de colores dorada y oscura
-- Fuente serif (Playfair Display)
-- Carrusel de imágenes hero
-- Textura de madera en sección CTA
-
-### Urban
-Diseño moderno y urbano con:
-- Efectos de neón vibrantes
-- Tipografía bold y uppercase
-- Galería estilo masonry
-- Fondo de ladrillos
-
-## 📄 Licencia
-
-Este proyecto fue desarrollado como parte de una migración de sitio estático a React.
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Por favor, abre un issue primero para discutir los cambios que te gustaría realizar.
-
----
-
-Desarrollado con ❤️ usando React y Vite
+1. Copiá `.env.example` a `.env` y completá `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY`.
+2. Ejecutá `supabase_schema.sql` en el SQL Editor de tu proyecto.

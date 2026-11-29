@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Location() {
     return (
-        <section className="py-24 bg-background-dark">
+        <section id="ubicacion" className="py-24 bg-background-dark">
             <div className="max-w-[1200px] mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
                 <div>
                     <h2 className="text-4xl md:text-5xl font-black uppercase tracking-tighter mb-8">Visítanos en el Centro</h2>
@@ -18,14 +18,14 @@ export default function Location() {
                             <span className="material-symbols-outlined text-primary">schedule</span>
                             <div>
                                 <h5 className="font-bold uppercase">Horario</h5>
-                                <p className="text-white/60">Lun - Sáb: 10:00 - 20:00<br />Dom: 11:00 - 18:00</p>
+                                <p className="text-white/60">Lun - Vie: 10:00 - 19:00<br />Sáb: 11:00 - 18:00 · Dom: Cerrado</p>
                             </div>
                         </div>
                         <div className="flex items-start gap-4">
                             <span className="material-symbols-outlined text-primary">call</span>
                             <div>
                                 <h5 className="font-bold uppercase">Teléfono</h5>
-                                <p className="text-white/60">+1 234 567 890</p>
+                                <p className="text-white/60">+54 11 1234-5678</p>
                             </div>
                         </div>
                     </div>
